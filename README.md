@@ -2,6 +2,12 @@
 
 Welcome! This repository showcases my software development expertise, selected project experience, and technical capabilities.
 
+## 🖥️ Portfolio Preview
+
+![Portfolio Homepage](portfolio-home.png)
+
+🔗 [Visit Live Portfolio](https://fullstack-portfolio-bw9c.onrender.com)
+
 ## 👨‍💻 About Me
 
 I'm Bhavesh S., a Technology Lead and Senior .NET Developer with 10+ years of experience building enterprise software solutions.
