@@ -5,7 +5,9 @@ Welcome! This repository showcases my software development expertise, selected p
 ## 🖥️ Portfolio Preview
 
 ![Portfolio Homepage](portfolio-home.png)
+## 💼 Projects Preview
 
+![Portfolio Projects](portfolio-projects.png)
 🔗 [Visit Live Portfolio](https://fullstack-portfolio-bw9c.onrender.com)
 
 ## 👨‍💻 About Me
